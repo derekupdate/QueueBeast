@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+# Keep ignores that apply across other ideas
+*.log
+AGENTS.md
+dist/
