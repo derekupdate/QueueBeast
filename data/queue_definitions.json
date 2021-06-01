@@ -1,0 +1,5 @@
+[
+  {"name": "day-trade", "discipline": "priority", "arrival": 12, "service": 8},
+  {"name": "support-desk", "discipline": "fifo", "arrival": 5, "service": 3},
+  {"name": "batch-export", "discipline": "batch", "arrival": 1, "service": 0.2}
+]
