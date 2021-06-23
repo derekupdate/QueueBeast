@@ -1,0 +1,3 @@
+- 2021-06-17: Sketch backlog visualization for afternoon pokes.
+- Keep arrival_patterns flexible so I can swap in CSVs or random draws later.
+- Maybe add a quick CLI that lets me pair a queue with a project hook before sleeping.
