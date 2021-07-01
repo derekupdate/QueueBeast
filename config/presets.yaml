@@ -1,0 +1,9 @@
+presets:
+  - name: "night-queue"
+    discipline: "fifo"
+    arrival_rate: 3.5
+    service_rate: 1.9
+  - name: "market-pulse"
+    discipline: "priority"
+    arrival_rate: 20
+    service_rate: 15
